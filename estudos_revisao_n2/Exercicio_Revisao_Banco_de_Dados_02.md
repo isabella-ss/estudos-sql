@@ -1,9 +1,5 @@
 # EXERCÍCIO DE REVISÃO – BANCO DE DADOS 02
 
-*2º semestre – 2º bimestre de 2026 | Prof. Wellington*
-
-**Aluno(a):** Isabella Saboia Serra
-
 ---
 
 ## 01) O que é Instância?
